@@ -13,7 +13,7 @@ This folder is the submission package. It explains how to import and configure t
 | `docs/Final_Test_Table.csv` | Test table: test cases, expected and actual results, evidence file names, execution IDs. Also kept as a Google Sheet. |
 | `docs/Fixing_Notes_and_Cost.pdf` | One-page change log, open issues and cost example. Source text: `docs/Fixing_Notes_Bangla.md`. |
 | `images/Workflow_Overview.png` | Main workflow canvas. |
-| `evidence/` | 13 selected screenshots referenced by the test table. |
+| `evidence/` | Screenshots referenced by the test table, including the three manual production runs (46, 47, 48). |
 | Demo video | Google Drive: https://drive.google.com/file/d/1h1gydxzK6R9iflw1hPgakU0-ACRKEfZO/view . Timestamps are pending author check (see section 10). |
 | Full recordings | Google Drive folder with all test recordings: https://drive.google.com/drive/folders/1UfTKju9xzoWQNQEBdbdLnHQBtEARHiv- |
 
@@ -101,6 +101,9 @@ Spreadsheet: `Module 9 - Course Inquiry Log` (ID `1gFTgZ_X5L-Q2RraPF-1PRYIsbz3Sz
 - **Duplicate check** is not atomic.
 - **Gateway credits** for the HTTP Request node: not verified.
 - **Curl runs during the wrong-key test** hit the production path `/webhook/course-inquiry-invalid-key-test`. No matching n8n execution was found for them.
+- **Execution 47 routing:** lead score 9 with `needs_human` true sets both the hot route and the support flag. Runs `route_taken` shows `support_escalation`, a Hot row was written, and alerts went to both `#sales-hot-leads` and `#support-escalation`. This is the current behaviour, not a separate fix.
+- **Manual production runs (46, 47, 48):** run by hand on the production webhook. Gmail draft for 46 was created, not sent. No Gmail send was tested.
+- **Intent labels:** the Runs sheet `intent` column stores Bangla display labels (for example `price` shows as কোর্সের মূলসংক্রান্ত প্রশ্ন), while `claude_output` keeps the English enum. Reviewers should check against `claude_output`.
 - **Duplicate screenshot** (`15_duplicate_submission_test.png`): phone numbers differ between the two requests in OCR. Check against the original image.
 
 ## 10. Demo video
