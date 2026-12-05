@@ -13,8 +13,9 @@ This folder is the submission package. It explains how to import and configure t
 | `docs/Final_Test_Table.csv` | Test table: test cases, expected and actual results, evidence file names, execution IDs. Also kept as a Google Sheet. |
 | `docs/Fixing_Notes_and_Cost.pdf` | One-page change log, open issues and cost example. Source text: `docs/Fixing_Notes_Bangla.md`. |
 | `images/Workflow_Overview.png` | Main workflow canvas. |
+| `bonus/` | Optional Lovable front-end bonus: README with links and scope notes. Bonus video is on Google Drive, not in the repo. |
 | `evidence/` | Screenshots referenced by the test table, including the three manual production runs (46, 47, 48). |
-| Demo video | Google Drive: https://drive.google.com/file/d/1h1gydxzK6R9iflw1hPgakU0-ACRKEfZO/view . Timestamps are pending author check (see section 10). |
+| Demo video | Google Drive (not stored in this repo): https://drive.google.com/file/d/1h1gydxzK6R9iflw1hPgakU0-ACRKEfZO/view . See section 10. |
 | Full recordings | Google Drive folder with all test recordings: https://drive.google.com/drive/folders/1UfTKju9xzoWQNQEBdbdLnHQBtEARHiv- |
 
 ## 2. Credentials to set after import
@@ -108,7 +109,11 @@ Spreadsheet: `Module 9 - Course Inquiry Log` (ID `1gFTgZ_X5L-Q2RraPF-1PRYIsbz3Sz
 
 ## 10. Demo video
 
-Demo video (Google Drive link in section 1): the timestamps and duration listed in the test table must be checked by the reviewer against the file. This README makes no claim about specific timestamps.
+The demo video is not stored in this repo, by design. It is in the Google Drive assignment folder (link in section 1). This README does not list video timestamps; each test in `docs/Final_Test_Table.csv` has its execution ID and screenshot in `evidence/` instead.
+
+## 12. Lovable bonus (optional)
+
+See `bonus/README.md` for the Lovable front-end bonus, its Drive video link and scope notes. The core assignment does not depend on it.
 
 ## 11. How to run one test (macOS zsh)
 
