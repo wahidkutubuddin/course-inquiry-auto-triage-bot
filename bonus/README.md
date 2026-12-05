@@ -9,7 +9,8 @@ An end-to-end demo: a Lovable front end sends a course inquiry to the n8n produc
 ## Links
 
 - Lovable app: [ADD LINK HERE]
-- Bonus demo video (Google Drive, assignment folder, subfolder "Bonus - Lovable Front End"): [ADD LINK HERE after the file is moved]
+- Bonus demo video (Google Drive folder "Bonus - Lovable Front End"): https://drive.google.com/drive/folders/1O3iRckLzx-a-lnw0PcjSx1ncDIB90maK?usp=sharing
+- Video file directly: https://drive.google.com/file/d/1z67M5fRQ-stKY5a9Bs4k4nBgx3D7wNDC/view
 - The video is not stored in this repo. Use the Drive link.
 
 ## Scope and honesty notes
