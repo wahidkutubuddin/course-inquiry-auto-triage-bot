@@ -1,0 +1,59 @@
+{
+  "name": "Module 9 - Workflow Error Alert",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "10eda0a8-15f3-4ae4-9aea-fed1a2f222e0",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "C0CP4FUA406",
+          "cachedResultName": "support-escalation"
+        },
+        "text": "={{ '⚠️ Workflow execution failed\nWorkflow: ' + ($json.workflow?.name ?? '') + '\nFailed node: ' + ($json.execution?.lastNodeExecuted ?? '') + '\nExecution ID: ' + ($json.execution?.id ?? '') + '\nExecution link: ' + ($json.execution?.url ?? '') }}",
+        "otherOptions": {
+          "includeLinkToWorkflow": false
+        }
+      },
+      "id": "3d595061-72aa-4bca-b0f4-f21be4b3c6e8",
+      "name": "Slack Error Alert",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.7,
+      "position": [
+        224,
+        0
+      ],
+      "webhookId": "b5ef9ae5-19af-47f3-95b2-78c59462b28f"
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Slack Error Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {}
+}
