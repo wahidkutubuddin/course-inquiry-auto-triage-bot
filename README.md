@@ -8,13 +8,14 @@ This folder is the submission package. It explains how to import and configure t
 
 | File | What it is |
 |---|---|
-| `Final_Test_Table_v3` | Google Sheet. Test cases, expected and actual results, evidence file names. |
-| `Final_Demo.mp4` | Production demo. Timestamps are pending author check (see section 10). |
-| `Workflow_Overview.png` | Main workflow canvas. |
-| `Main_Workflow_cleaned.json` | Main workflow export, ready to import. The export contains no credential blocks and no `meta.instanceId`. Credentials are set by name (section 2). |
-| `Error_Workflow.json` | Error workflow export, credential-free. |
-| `Fixing_Notes_and_Cost.pdf` | One-page change log, open issues and cost example. Source text: `Fixing_Notes_Bangla.md`. |
-| `Evidence/` | Screenshots and recordings referenced by the test table. |
+| `workflows/Main_Workflow.json` | Main n8n workflow export, ready to import. No credential values or instance metadata. Credentials are set by name (section 2). |
+| `workflows/Error_Workflow.json` | Error-handler workflow export, credential-free. |
+| `docs/Final_Test_Table.csv` | Test table: test cases, expected and actual results, evidence file names, execution IDs. Also kept as a Google Sheet. |
+| `docs/Fixing_Notes_and_Cost.pdf` | One-page change log, open issues and cost example. Source text: `docs/Fixing_Notes_Bangla.md`. |
+| `images/Workflow_Overview.png` | Main workflow canvas. |
+| `evidence/` | 13 selected screenshots referenced by the test table. |
+| Demo video | Google Drive: https://drive.google.com/file/d/1h1gydxzK6R9iflw1hPgakU0-ACRKEfZO/view . Timestamps are pending author check (see section 10). |
+| Full recordings | Google Drive folder with all test recordings: https://drive.google.com/drive/folders/1UfTKju9xzoWQNQEBdbdLnHQBtEARHiv- |
 
 ## 2. Credentials to set after import
 
@@ -32,8 +33,8 @@ Both Claude nodes need a credential on the receiving instance (Anthropic key, or
 
 ## 3. Import steps
 
-1. Import `Error_Workflow.json` first, then configure its Slack node.
-2. Import `Main_Workflow_cleaned.json`.
+1. Import `workflows/Error_Workflow.json` first, then configure its Slack node.
+2. Import `workflows/Main_Workflow.json`.
 3. Set the credentials in section 2.
 4. In the main workflow Settings, select the imported error workflow.
 5. Share the Google Sheet (section 4) with the account used in the Sheets credential, with edit access.
@@ -104,7 +105,7 @@ Spreadsheet: `Module 9 - Course Inquiry Log` (ID `1gFTgZ_X5L-Q2RraPF-1PRYIsbz3Sz
 
 ## 10. Demo video
 
-`Final_Demo.mp4`: the timestamps and duration listed in the test table must be checked by the reviewer against the file. This README makes no claim about specific timestamps.
+Demo video (Google Drive link in section 1): the timestamps and duration listed in the test table must be checked by the reviewer against the file. This README makes no claim about specific timestamps.
 
 ## 11. How to run one test (macOS zsh)
 
